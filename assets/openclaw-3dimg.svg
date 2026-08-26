@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">OpenClaw 3D portrait replacement</title>
+  <desc id="desc">Warm 3D-style portrait of a woman with braided hair, a yellow hibiscus flower, and a friendly red robotic claw companion on her shoulder.</desc>
+  <defs>
+    <radialGradient id="bg" cx="75%" cy="10%" r="90%"><stop offset="0" stop-color="#ffe3af"/><stop offset="45%" stop-color="#e89266"/><stop offset="100%" stop-color="#74251f"/></radialGradient>
+    <radialGradient id="skin" cx="45%" cy="28%" r="70%"><stop offset="0" stop-color="#f2b071"/><stop offset="55%" stop-color="#b96536"/><stop offset="100%" stop-color="#653018"/></radialGradient>
+    <radialGradient id="red" cx="35%" cy="22%" r="80%"><stop offset="0" stop-color="#ff9b59"/><stop offset="45%" stop-color="#e52e16"/><stop offset="100%" stop-color="#64100d"/></radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#250606" flood-opacity=".45"/></filter>
+    <linearGradient id="braid" x1="0" x2="1"><stop stop-color="#050404"/><stop offset=".5" stop-color="#2b1b16"/><stop offset="1" stop-color="#090606"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="160" cy="90" r="280" fill="#ffd8bc" opacity=".32" filter="url(#soft)"/><circle cx="1040" cy="160" r="330" fill="#ffe8b8" opacity=".5" filter="url(#soft)"/>
+  <g filter="url(#shadow)">
+    <path d="M391 502h202c63 96 121 230 166 398H230c40-172 94-307 161-398z" fill="#9f1725"/>
+    <path d="M447 492h122v154c-22 28-75 28-122 0z" fill="#8f4527"/>
+    <ellipse cx="488" cy="314" rx="255" ry="295" fill="#120b0a"/>
+    <g stroke="url(#braid)" stroke-width="16" stroke-linecap="round" fill="none" opacity=".98">
+      <path d="M280 130c-71 185-91 459-142 737"/><path d="M316 99c-29 190-47 508-75 787"/><path d="M354 78c-4 191-9 519-11 810"/><path d="M397 67c21 195 27 528 25 814"/><path d="M637 117c70 189 114 482 140 754"/><path d="M673 174c81 178 154 390 203 676"/>
+    </g>
+    <ellipse cx="505" cy="323" rx="178" ry="222" fill="url(#skin)"/>
+    <path d="M347 254c36-123 93-184 177-188 102-4 161 80 181 205-83-58-247-63-358-17z" fill="#100908"/>
+    <g fill="#130b08"><path d="M405 296c40-24 77-28 112-8"/><path d="M560 288c39-17 77-12 113 13"/></g>
+    <ellipse cx="455" cy="348" rx="35" ry="24" fill="#fff7eb"/><ellipse cx="609" cy="350" rx="35" ry="24" fill="#fff7eb"/><circle cx="465" cy="350" r="16" fill="#23120c"/><circle cx="600" cy="351" r="16" fill="#23120c"/><circle cx="471" cy="343" r="5" fill="#fff"/><circle cx="606" cy="344" r="5" fill="#fff"/>
+    <path d="M511 374c-17 38-31 64-1 74" fill="none" stroke="#73371f" stroke-width="6" stroke-linecap="round"/><path d="M442 485c52 39 115 39 170 1" fill="none" stroke="#74302c" stroke-width="9" stroke-linecap="round"/><path d="M466 492c38 14 78 14 119 0" fill="none" stroke="#f0a28d" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(270 310)"><g fill="#ffc04d" stroke="#c9781d" stroke-width="3"><ellipse rx="65" ry="31" transform="rotate(0) translate(45)"/><ellipse rx="65" ry="31" transform="rotate(60) translate(45)"/><ellipse rx="65" ry="31" transform="rotate(120) translate(45)"/><ellipse rx="65" ry="31" transform="rotate(180) translate(45)"/><ellipse rx="65" ry="31" transform="rotate(240) translate(45)"/><ellipse rx="65" ry="31" transform="rotate(300) translate(45)"/></g><circle r="23" fill="#8f2d16"/></g>
+  </g>
+  <g filter="url(#shadow)">
+    <ellipse cx="845" cy="436" rx="142" ry="126" fill="url(#red)" stroke="#5d0e0d" stroke-width="8"/><circle cx="790" cy="423" r="35" fill="#121314" stroke="#77f8ff" stroke-width="7"/><circle cx="903" cy="423" r="35" fill="#121314" stroke="#77f8ff" stroke-width="7"/><path d="M807 483c25 24 55 24 80 0" fill="none" stroke="#160707" stroke-width="7" stroke-linecap="round"/>
+    <g fill="none" stroke-linecap="round"><path d="M752 493c-56 28-107 78-139 143" stroke="#5e0c0c" stroke-width="28"/><path d="M752 493c-56 28-107 78-139 143" stroke="#ff6535" stroke-width="17"/><path d="M950 491c69 33 120 85 156 153" stroke="#5e0c0c" stroke-width="28"/><path d="M950 491c69 33 120 85 156 153" stroke="#ff6535" stroke-width="17"/></g>
+    <ellipse cx="594" cy="653" rx="76" ry="44" fill="url(#red)" stroke="#5e0c0c" stroke-width="8"/><ellipse cx="1124" cy="660" rx="76" ry="44" fill="url(#red)" stroke="#5e0c0c" stroke-width="8"/>
+    <path d="M780 326c-4-54 18-88 68-104" fill="none" stroke="#cc1d13" stroke-width="8"/><circle cx="852" cy="221" r="12" fill="#ff6535"/><path d="M920 327c26-66 73-100 141-99" fill="none" stroke="#cc1d13" stroke-width="8"/><circle cx="1070" cy="229" r="12" fill="#ff6535"/>
+    <path d="M770 363c28-40 74-62 138-62" fill="none" stroke="#fff2dc" stroke-width="8" opacity=".7"/>
+  </g>
+</svg>
